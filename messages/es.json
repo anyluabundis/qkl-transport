@@ -1,0 +1,123 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "services": "Servicios",
+    "serviceAreas": "Áreas de Servicio",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "getQuote": "Cotización Gratis",
+    "callNow": "Llamar Ahora"
+  },
+  "hero": {
+    "badge": "Registrado · Asegurado · USDOT 4231324",
+    "title1": "SERVICIOS DE",
+    "title2": "DUMP TRUCK",
+    "title3": "EN FLORIDA",
+    "subtitle": "Arena, grava, tierra y materiales de construcción entregados a tiempo. Servimos a contratistas y constructores en toda Florida Central.",
+    "cta1": "Cotización Gratis",
+    "cta2": "Llamar 352-677-1491",
+    "stat1Num": "70K",
+    "stat1Label": "LBS Capacidad",
+    "stat2Num": "4",
+    "stat2Label": "Ejes",
+    "stat3Num": "FL",
+    "stat3Label": "Licenciado DOT",
+    "stat4Num": "24/7",
+    "stat4Label": "Disponibilidad"
+  },
+  "trustBar": {
+    "usdot": "USDOT",
+    "capacity": "Capacidad",
+    "axles": "Ejes",
+    "phone": "Teléfono",
+    "location": "Ubicación",
+    "capacityVal": "70,000 lbs",
+    "axlesVal": "4 Ejes",
+    "phoneVal": "352-677-1491",
+    "locationVal": "Mascotte, FL"
+  },
+  "services": {
+    "badge": "Qué Transportamos",
+    "title": "Servicios Profesionales de Dump Truck",
+    "subtitle": "Desde cimientos residenciales hasta grandes proyectos comerciales — movemos lo que necesitas, cuando lo necesitas.",
+    "items": [
+      { "title": "Arena", "desc": "Arena limpia para cimentaciones, nivelación y proyectos de landscaping." },
+      { "title": "Tierra de Relleno", "desc": "Tierra de calidad para preparación de terreno y trabajos de elevación." },
+      { "title": "Grava", "desc": "Grava para drenaje, entradas y base de caminos entregada en tu obra." },
+      { "title": "Roca y Piedra", "desc": "Piedra decorativa y estructural para todo tipo de proyectos." },
+      { "title": "Asfalto", "desc": "Transporte de asfalto para contratistas de pavimentación y trabajos viales." },
+      { "title": "Escombros", "desc": "Remoción eficiente de desechos de demolición y construcción." },
+      { "title": "Agregados", "desc": "Materiales de base y agregados mixtos para contratistas." },
+      { "title": "Materiales de Construcción", "desc": "Transporte general de materiales para obras residenciales y comerciales." }
+    ],
+    "cta": "Solicitar Cotización para Este Servicio"
+  },
+  "why": {
+    "badge": "Por Qué Elegirnos",
+    "title": "La Opción Confiable para Contratistas en Florida",
+    "subtitle": "Cuando tu proyecto depende de entregas a tiempo, necesitas un equipo que cumpla.",
+    "items": [
+      { "title": "Entrega Puntual", "desc": "Entendemos que los retrasos te cuestan dinero. Nuestros camiones llegan cuando se programan, siempre." },
+      { "title": "Licenciado y Asegurado", "desc": "Totalmente licenciado con USDOT 4231324. Tu proyecto está protegido de principio a fin." },
+      { "title": "Gran Capacidad", "desc": "Camión de 4 ejes con capacidad de 70,000 lbs. Mueve más material en menos viajes." },
+      { "title": "Experiencia Local", "desc": "Con base en Mascotte, FL — conocemos las carreteras, regulaciones y contratistas de Florida Central." },
+      { "title": "7 Días a la Semana", "desc": "Los proyectos no se detienen los fines de semana. Nosotros tampoco." },
+      { "title": "Comunicación Directa", "desc": "Habla directamente con el dueño. Sin intermediarios, sin demoras." }
+    ]
+  },
+  "areas": {
+    "badge": "Áreas de Servicio",
+    "title": "Servimos Toda Florida Central",
+    "subtitle": "Con base en Mascotte, FL — atendemos contratistas y constructores en toda Florida Central y más.",
+    "cities": [
+      "Orlando", "Tampa", "Kissimmee", "Clermont", "Leesburg",
+      "The Villages", "Ocala", "Lakeland", "Sanford", "Gainesville",
+      "Mascotte", "Groveland", "Minneola", "Winter Garden", "Apopka",
+      "Mount Dora", "Eustis", "Tavares", "Daytona Beach", "Melbourne",
+      "Montverde", "Ocoee", "Windermere", "Celebration", "Haines City"
+    ],
+    "note": "¿No ves tu ciudad? Viajamos por toda Florida. Llámanos para confirmar disponibilidad en tu área.",
+    "cta": "Verificar Disponibilidad en Tu Área"
+  },
+  "cta": {
+    "title": "¿Listo para Comenzar?",
+    "subtitle": "Contáctanos hoy para una cotización rápida y gratuita. Respondemos el mismo día.",
+    "btn1": "Cotización Gratis",
+    "btn2": "Llamar 352-677-1491"
+  },
+  "contact": {
+    "badge": "Contáctanos",
+    "title": "Solicita una Cotización Gratis",
+    "subtitle": "Llena el formulario y te respondemos el mismo día. O llámanos directamente.",
+    "form": {
+      "name": "Nombre Completo",
+      "phone": "Número de Teléfono",
+      "service": "Servicio Necesario",
+      "city": "Ciudad de Entrega",
+      "message": "Detalles del Proyecto (opcional)",
+      "submit": "Enviar Solicitud",
+      "sending": "Enviando...",
+      "success": "¡Gracias! Nos comunicaremos contigo pronto.",
+      "error": "Algo salió mal. Por favor llámanos directamente.",
+      "services": ["Arena", "Tierra de Relleno", "Grava", "Roca y Piedra", "Asfalto", "Escombros", "Agregados", "Otro"]
+    },
+    "info": {
+      "phone": "352-677-1491",
+      "email": "qkltransportllc@gmail.com",
+      "location": "Mascotte, FL",
+      "hours": "Lun–Dom: Disponible 24/7",
+      "usdot": "USDOT 4231324"
+    }
+  },
+  "footer": {
+    "tagline": "Servicios profesionales de dump truck en toda Florida Central.",
+    "services": "Servicios",
+    "company": "Empresa",
+    "legal": "Legal",
+    "privacy": "Política de Privacidad",
+    "terms": "Términos de Servicio",
+    "accessibility": "Accesibilidad",
+    "rights": "Todos los derechos reservados.",
+    "usdot": "USDOT 4231324 · Mascotte, FL · Licenciado y Asegurado"
+  }
+}

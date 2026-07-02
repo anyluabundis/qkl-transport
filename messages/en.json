@@ -1,0 +1,123 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "serviceAreas": "Service Areas",
+    "about": "About",
+    "contact": "Contact",
+    "getQuote": "Get a Free Quote",
+    "callNow": "Call Now"
+  },
+  "hero": {
+    "badge": "Registered · Insured · USDOT 4231324",
+    "title1": "DUMP TRUCK",
+    "title2": "SERVICES",
+    "title3": "IN FLORIDA",
+    "subtitle": "Sand, gravel, fill dirt and construction materials delivered on time. Serving contractors and builders across Central Florida.",
+    "cta1": "Get a Free Quote",
+    "cta2": "Call 352-677-1491",
+    "stat1Num": "70K",
+    "stat1Label": "LBS Capacity",
+    "stat2Num": "4",
+    "stat2Label": "Axle Truck",
+    "stat3Num": "FL",
+    "stat3Label": "DOT Licensed",
+    "stat4Num": "24/7",
+    "stat4Label": "Availability"
+  },
+  "trustBar": {
+    "usdot": "USDOT",
+    "capacity": "Capacity",
+    "axles": "Axles",
+    "phone": "Phone",
+    "location": "Location",
+    "capacityVal": "70,000 lbs",
+    "axlesVal": "4 Axle",
+    "phoneVal": "352-677-1491",
+    "locationVal": "Mascotte, FL"
+  },
+  "services": {
+    "badge": "What We Haul",
+    "title": "Professional Dump Truck Services",
+    "subtitle": "From residential foundations to large commercial projects — we move what you need, when you need it.",
+    "items": [
+      { "title": "Sand", "desc": "Clean fill sand for foundations, grading and landscaping projects." },
+      { "title": "Fill Dirt", "desc": "Quality fill dirt for site preparation and elevation work." },
+      { "title": "Gravel", "desc": "Drainage, driveways and road base aggregate delivered to your site." },
+      { "title": "Rock & Stone", "desc": "Decorative and structural stone for all project types." },
+      { "title": "Asphalt", "desc": "Asphalt hauling for paving contractors and road work." },
+      { "title": "Construction Debris", "desc": "Efficient removal of demolition and construction waste." },
+      { "title": "Aggregates", "desc": "Base materials and mixed aggregates for contractors." },
+      { "title": "Construction Materials", "desc": "General material hauling for residential and commercial builds." }
+    ],
+    "cta": "Request a Quote for This Service"
+  },
+  "why": {
+    "badge": "Why Choose QKL",
+    "title": "The Reliable Choice for Florida Contractors",
+    "subtitle": "When your project depends on timely delivery, you need a team that shows up.",
+    "items": [
+      { "title": "On-Time Delivery", "desc": "We understand that delays cost you money. Our trucks arrive when scheduled, every time." },
+      { "title": "Licensed & Insured", "desc": "Fully licensed with USDOT 4231324. Your project is protected from start to finish." },
+      { "title": "Heavy Capacity", "desc": "4-axle truck with 70,000 lbs capacity. Move more material in fewer trips." },
+      { "title": "Local Expertise", "desc": "Based in Mascotte, FL — we know Central Florida roads, regulations and contractors." },
+      { "title": "7 Days a Week", "desc": "Projects don't stop on weekends. Neither do we." },
+      { "title": "Direct Communication", "desc": "Talk directly with the owner. No middlemen, no runaround." }
+    ]
+  },
+  "areas": {
+    "badge": "Service Areas",
+    "title": "Serving All of Central Florida",
+    "subtitle": "Based in Mascotte, FL — we serve contractors and builders throughout Central Florida and beyond.",
+    "cities": [
+      "Orlando", "Tampa", "Kissimmee", "Clermont", "Leesburg",
+      "The Villages", "Ocala", "Lakeland", "Sanford", "Gainesville",
+      "Mascotte", "Groveland", "Minneola", "Winter Garden", "Apopka",
+      "Mount Dora", "Eustis", "Tavares", "Daytona Beach", "Melbourne",
+      "Montverde", "Ocoee", "Windermere", "Celebration", "Haines City"
+    ],
+    "note": "Don't see your city? We travel throughout Florida. Call us to confirm availability in your area.",
+    "cta": "Check Availability in Your Area"
+  },
+  "cta": {
+    "title": "Ready to Get Started?",
+    "subtitle": "Contact us today for a fast, free quote. We respond same day.",
+    "btn1": "Get a Free Quote",
+    "btn2": "Call 352-677-1491"
+  },
+  "contact": {
+    "badge": "Get In Touch",
+    "title": "Request a Free Quote",
+    "subtitle": "Fill out the form and we'll get back to you same day. Or call us directly.",
+    "form": {
+      "name": "Full Name",
+      "phone": "Phone Number",
+      "service": "Service Needed",
+      "city": "Delivery City",
+      "message": "Project Details (optional)",
+      "submit": "Send Quote Request",
+      "sending": "Sending...",
+      "success": "Thank you! We'll contact you shortly.",
+      "error": "Something went wrong. Please call us directly.",
+      "services": ["Sand", "Fill Dirt", "Gravel", "Rock & Stone", "Asphalt", "Construction Debris", "Aggregates", "Other"]
+    },
+    "info": {
+      "phone": "352-677-1491",
+      "email": "qkltransportllc@gmail.com",
+      "location": "Mascotte, FL",
+      "hours": "Mon–Sun: Available 24/7",
+      "usdot": "USDOT 4231324"
+    }
+  },
+  "footer": {
+    "tagline": "Professional dump truck services across Central Florida.",
+    "services": "Services",
+    "company": "Company",
+    "legal": "Legal",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "accessibility": "Accessibility",
+    "rights": "All rights reserved.",
+    "usdot": "USDOT 4231324 · Mascotte, FL · Licensed & Insured"
+  }
+}
